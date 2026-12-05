@@ -12,7 +12,7 @@ ADB
 
 Shizuku
 - [Shizuku官网](https://shizuku.rikka.app/) - [Github](https://github.com/RikkaApps/Shizuku/releases) 已断更，适合android16及以下使用
-- [Shizuku](https://github.com/lhj1618GitHub/Shizuku) - lhj1618版 兼容android17，基于RikkaApps/Shizuku_v13.6.0版修改
+- lhj1618版 - [Github](https://github.com/lhj1618GitHub/Shizuku) -  兼容android17，基于RikkaApps/Shizuku_v13.6.0版修改，两方案版本
 
 
 Root
