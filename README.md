@@ -11,11 +11,9 @@ ADB
 - [adb授权命令与说明](./help/adb授权命令.md) - [ADB工具包下载](https://gitee.com/lhj1618/GGKD/releases/download/releases/adb.zip)
 
 Shizuku
-- [Shizuku官网](https://shizuku.rikka.app/) - [Github](https://github.com/RikkaApps/Shizuku/releases)
-- RazGame版 - [Github](https://github.com/RazGame/Shizuku) 支持17，目前最接近原版的，无额外功能
-- HSSkyBoy版 - [Github](https://github.com/HSSkyBoy/Shizuku) 支持17，增加无线自启动/保活
-- thedjchi版 - [Github](https://github.com/thedjchi/Shizuku/releases) 支持17，增加无线自启动/保活，集成墓碑模式等小工具
-- [lingyu版](https://lingyu-1qj.pages.dev/Shizuku)  支持17，增加无线自启动/保活，集成联网控制/shell等小工具
+- [Shizuku官网](https://shizuku.rikka.app/) - [Github](https://github.com/RikkaApps/Shizuku/releases) 已断更，适合android16及以下使用
+- [Shizuku](https://github.com/lhj1618GitHub/Shizuku) - lhj1618版 兼容android17，基于RikkaApps/Shizuku_v13.6.0版修改
+
 
 Root
 - [KernelSU官网](https://kernelsu.org/zh_CN/) - [Github](https://github.com/tiann/KernelSU)
