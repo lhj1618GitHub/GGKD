@@ -1,7 +1,7 @@
  # [GKD官网](https://gkd.li/) - [官方GitHub发布页](https://github.com/gkd-kit/gkd/releases)
 
 - [第三方Github订阅列表](https://github.com/topics/gkd-subscription) - [我的订阅信息](./releases/readme.md)
-- [测试专用订阅](./.temp/readme.md) - [releases](https://github.com/lhj1618GitHub/GGKD/releases)
+- [测试专用订阅](./.temp/readme.md) - [releases](https://github.com/lhj3432/GGKD/releases)
 
 ---
 
@@ -12,7 +12,7 @@ ADB
 
 Shizuku
 - [Shizuku官网](https://shizuku.rikka.app/) - [Github](https://github.com/RikkaApps/Shizuku/releases) 已断更，适合android16及以下使用
-- lhj1618版 - [Github](https://github.com/lhj1618GitHub/Shizuku) -  兼容android17，基于RikkaApps/Shizuku_v13.6.0版修改，两方案版本
+- lhj1618版 - [Github](https://github.com/lhj3432/Shizuku) -  兼容android17，基于RikkaApps/Shizuku_v13.6.0版修改，两方案版本
 
 
 Root
@@ -36,9 +36,9 @@ Root
     - 增强脚本.js - [Github发布页](https://github.com/adproqwq/MikuMagicWand/releases) 美化页面/增强规则参数插入/坐标获取
     - [官方网站重定向至Plus版.js](https://github.com/cjy0812/inspect-plus/raw/refs/heads/main/userscripts/url-redirect.user.js) - [GitHub发布页](https://github.com/cjy0812/inspect-plus)
 
-- 其它辅助工具 - [最新在线版](https://lhj1618github.github.io/html/)：
-    - [json5.html](https://lhj1618github.github.io/html/json5.html) / [json5-noline.html](https://gitee.com/lhj1618/GGKD/releases/download/releases/json5-noline.zip)；支持导入所有格式文件，导出为json/json5
-    - [GKD订阅文件工具](https://lhj1618github.github.io/html/GKD-TOOL.html)：含创建和可视化编辑功能；支持json5格式化，支持格式 md txt ts json json5 html 
+- 其它辅助工具 - [最新在线版](https://lhj3432.github.io/html/)：
+    - [json5.html](https://lhj3432.github.io/html/json5.html) / [json5-noline.html](https://gitee.com/lhj1618/GGKD/releases/download/releases/json5-noline.zip)；支持导入所有格式文件，导出为json/json5
+    - [GKD订阅文件工具](https://lhj3432.github.io/html/GKD-TOOL.html)：含创建和可视化编辑功能；支持json5格式化，支持格式 md txt ts json json5 html 
 
 - 第三方规则
     - [在GitHub搜索](https://github.com/topics/gkd-subscription)
@@ -56,5 +56,5 @@ Root
 
 # END
 
-GGKD：[Github](https://github.com/lhj1618GitHub/GGKD) & 李跳跳：[Github](https://github.com/lhj1618GitHub/LiTT)
+GGKD：[Github](https://github.com/lhj3432/GGKD) & 李跳跳：[Github](https://github.com/lhj3432/LiTT)
 
