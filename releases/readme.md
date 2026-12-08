@@ -1,11 +1,11 @@
- [返回仓库首页](https://github.com/lhj1618GitHub/GGKD)
+ [返回仓库首页](../)
  
  ---
  
  **正式订阅文件存放目录** 
 
 - [最新订阅文件](./lhj1618.json5) - [最新版本号](./version.json5)
-- [去网页编辑](https://github.com/lhj1618GitHub/GGKD/edit/master/releases/lhj1618.json5)- [订阅表头信息](./订阅信息.md)
+- [去网页编辑](https://github.com/lhj3432/GGKD/edit/master/releases/lhj1618.json5)- [订阅表头信息](./订阅信息.md)
 
 ---
 
@@ -23,16 +23,16 @@ https://gitee.com/lhj1618/GGKD/raw/master/releases/lhj1618.json5
 
 - 原raw链接(国内访问不稳定)
 ```
-https://raw.githubusercontent.com/lhj1618GitHub/GGKD/master/releases/lhj1618.json5
+https://raw.githubusercontent.com/lhj3432/GGKD/master/releases/lhj1618.json5
 ```
 
 - 代理加速Github
 ```
-https://gh-proxy.org/https://raw.githubusercontent.com/lhj1618GitHub/GGKD/master/releases/lhj1618.json5
+https://gh-proxy.org/https://raw.githubusercontent.com/lhj3432/GGKD/master/releases/lhj1618.json5
 ```
 
 ```
-https://gh-proxy.at9.net/https://raw.githubusercontent.com/lhj1618GitHub/GGKD/master/releases/lhj1618.json5
+https://gh-proxy.at9.net/https://raw.githubusercontent.com/lhj3432/GGKD/master/releases/lhj1618.json5
 ```
 
 ---
@@ -57,6 +57,6 @@ https://gh-proxy.at9.net/https://raw.githubusercontent.com/lhj1618GitHub/GGKD/ma
 
 ---
 
-[返回仓库首页](https://github.com/lhj1618GitHub/GGKD)
+[返回仓库首页](../)
 
 
