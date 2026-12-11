@@ -1,4 +1,4 @@
-name: Clean All Workflow Runs
+name: 清理 actions 记录
 
 on:
   workflow_dispatch:   # 仅手动触发，不会自动运行
