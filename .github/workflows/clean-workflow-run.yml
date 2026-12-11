@@ -1,0 +1,62 @@
+name: Clean All Workflow Runs
+
+on:
+  workflow_dispatch:   # 仅手动触发，不会自动运行
+
+permissions:
+  actions: write       # 必需：列出和删除工作流运行记录
+  contents: read       # 读取仓库基本信息（最小权限）
+
+jobs:
+  purge:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Delete all workflow runs (except current)
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          CURRENT_RUN_ID: ${{ github.run_id }}
+        run: |
+          set -euo pipefail
+
+          echo "Current run ID: $CURRENT_RUN_ID"
+          echo "Target repository: $GH_REPO"
+
+          page=1
+          per_page=100
+          total_deleted=0
+
+          while true; do
+            echo "Fetching page $page..."
+
+            # 获取原始响应，用于判断是否还有数据
+            response=$(gh api "repos/$GH_REPO/actions/runs?per_page=$per_page&page=$page")
+            runs_count=$(echo "$response" | jq '.workflow_runs | length')
+
+            if [ "$runs_count" -eq 0 ]; then
+              echo "No more runs found on page $page. Stopping."
+              break
+            fi
+
+            # 提取当前页的所有运行 ID，排除正在执行的本次运行
+            run_ids=$(echo "$response" | jq -r ".workflow_runs[] | select(.id != $CURRENT_RUN_ID) | .id")
+
+            if [ -z "$run_ids" ]; then
+              echo "Page $page contains only the current run. Skipping deletions on this page."
+            else
+              while IFS= read -r run_id; do
+                [ -z "$run_id" ] && continue
+                echo "Deleting workflow run $run_id..."
+                if gh api -X DELETE "repos/$GH_REPO/actions/runs/$run_id" 2>/dev/null; then
+                  total_deleted=$((total_deleted + 1))
+                else
+                  echo "  Warning: Failed to delete run $run_id (it may already be gone, or is in progress)."
+                fi
+              done <<< "$run_ids"
+            fi
+
+            page=$((page + 1))
+          done
+
+          echo "=========================================="
+          echo "Deletion complete. Total runs deleted: $total_deleted"
