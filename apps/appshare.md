@@ -9,8 +9,9 @@
       desc: '[跳过]',
       rules: [
         {
-          matches: [
-            '[vid="v_jump"]',
+          matchTime: 8000,
+          anyMatches: [
+            '[vid="v_jump"]','@View[clickable=true][visibleToUser=true] <3 FrameLayout <2 FrameLayout < [vid="tp_splash_container_id"]',
           ],
           fastQuery: true,
           activityIds: [
